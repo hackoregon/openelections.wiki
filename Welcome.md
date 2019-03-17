@@ -1,4 +1,3 @@
-# Welcome to the Open Elections Team
 
 ## Contributing
 
