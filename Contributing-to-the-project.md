@@ -39,9 +39,9 @@ git flow feature start name-your-feature-branch
 git commit --allow-empty -m "Starting feature work on GH-26"
 ```
 
-Now, open a pull request and label with WIP: Your Feature Name GH-26
+Now, open a pull request and label with WIP: Your Feature Name GH-26. This will let everyone know you are ready to start working on the issue and tag the issue with you PR. Write your code, commit small stuff often and rebase off develop often.
 
-This will let everyone know you are ready to start working on the issue.
+When the PR is ready, remove WIP from the title, and we'll get it reviewed and merged in.
 
 
 
