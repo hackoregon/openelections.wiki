@@ -1,10 +1,8 @@
 We welcome contributions to the project!
 
-## Branching Git Flow
+Our project uses [Git Flow](https://jeffkreeftmeijer.com/git-flow/). We use a develop branch as the 'main' branch for all feature work. All feature branch off of develop, and through pull requests on github, are merged into develop. When we are ready for a release, we cut a 'release', validate in QA and then finish the release, which merges into master with a release tag.
 
-Our project uses Git [Git Flow](https://jeffkreeftmeijer.com/git-flow/). We use a develop branch as the 'main' branch for all feature work. All feature branch off of develop, and through pull requests on github, are merged into develop. When we are ready for a release, we cut a 'release', validate in QA and then finish the release, which merges into master with a release tag.
-
-### Development Flow
+### Settings
 
 First, setup GitFlow on your machine. [Installation Guide](https://github.com/nvie/gitflow/wiki/Installation) Second, clone the repo locally. Finally, update your .git/config settings for the project by opening the file openelections/.git/config, and replace with the following:
 
@@ -29,6 +27,21 @@ First, setup GitFlow on your machine. [Installation Guide](https://github.com/nv
 	support = support/
 	versiontag =
 ```
+
+### Development Flow
+
+To get started, hop onto our Projects board and identify a story. Next, create a feature branch off of develop and push to github:
+
+```
+git checkout develop
+git pull develop
+git flow feature start name-your-feature-branch
+git commit --allow-empty -m "Starting feature work on GH-26"
+```
+
+Now, open a pull request and label with WIP: Your Feature Name GH-26
+
+This will let everyone know you are ready to start working on the issue.
 
 
 
