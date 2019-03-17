@@ -6,5 +6,29 @@ Our project uses Git [Git Flow](https://jeffkreeftmeijer.com/git-flow/). We use 
 
 ### Development Flow
 
-First, setup GitFlow on your machine. [Installation Guide](https://github.com/nvie/gitflow/wiki/Installation)
+First, setup GitFlow on your machine. [Installation Guide](https://github.com/nvie/gitflow/wiki/Installation) Second, clone the repo locally. Finally, update your .git/config settings for the project by opening the file openelections/.git/config, and replace with the following:
+
+```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = git@github.com:hackoregon/openelections.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[gitflow "branch"]
+	master = master
+	develop = develop
+[gitflow "prefix"]
+	feature = feature/
+	release = release/
+	hotfix = hotfix/
+	support = support/
+	versiontag =
+```
+
+
 
