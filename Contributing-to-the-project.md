@@ -30,7 +30,7 @@ First, setup GitFlow on your machine. [Installation Guide](https://github.com/nv
 
 ### Development Flow
 
-To get started, hop onto our Projects board and identify a story. Next, create a feature branch off of develop and push to github:
+To get started, hop onto our Projects board and identify a story. Next, create a feature branch off of develop and push to GitHub:
 
 ```
 git checkout develop
