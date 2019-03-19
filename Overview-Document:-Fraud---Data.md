@@ -22,4 +22,8 @@ The data should be as linked as possible to allow for easy and fast comparisons.
 
 
 ## Data Sources
-Oregon voter file
+- Oregon voter file
+- Arts Tax?
+- Tax Lots 
+- Zip Code Data
+- Additional age/address verification: from API if need be, but minimize as second-line due to cost concerns
