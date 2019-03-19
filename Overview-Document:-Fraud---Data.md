@@ -1,7 +1,7 @@
 # Fraud Detection Overview
+CIVIC Software Foundation Proposal for the Open and Accountable Elections Program (OAEP) Application
 
-
-## Types of Fraud
+## Fraud Detection Overview
 Mechanisms are intended to assist OAE staff in detecting fraud and do not need to be 100% automated. The idea is to provide a flexible interface for the campaigns to easily report their transactions—ideally with as little manual data entry as possible on their part—and to provide OAE staff as many ways as possible to sort and compare the data for “gut checks” in addition to some automated detection of unusual patterns. 
 
 The data should be as linked as possible to allow for easy and fast comparisons.
