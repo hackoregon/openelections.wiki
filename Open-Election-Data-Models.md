@@ -60,13 +60,13 @@ Permissions enable a user to conduct CRUD operations in the system. All permissi
 **Table name: Permissions**
 
 Required fields
-``
+```
 userId* - the user record - Indexed
 permissionLevel - enum[create|update|read|delete]
 resource* - enum[User|Donation|] - a human readable service or action identifier. Can correspond to the table name, a service, capability, etc. The dictionary is kept in the application.
 governmentId* - the government id - if set, applies to all campaigns under the government
 campaignId* - the campaign id - if set, applies to only the campaign
-``
+```
 ## Campaign
 
 Campaigns are entities that will receive donation match funds. They submit donations and expenditures, and receive a matching donation. Campaigns are for ONE candidate running for office. A user can be connected to multiple campaigns.
