@@ -1,6 +1,6 @@
 ## All tables
 
-Required fields are the minimum number of fields required to create the record in the database.
+Required fields are the minimum number of fields required to **create the record** in the database. The application may require additional fields.
 
 required fields:
 ```
