@@ -29,6 +29,8 @@ domain - varchar(255) - the fully qualified domain name for the program (https:/
 ## User
 Users have access to the system, are linked to permissions and can add/edit/read data.
 
+**Table name: Users**
+
 Required Fields:
 ```
 email - varchar(255) - required - the email of the user -  Indexed
@@ -52,6 +54,8 @@ postcalCode - varchar(255) - the postal code - 5 to 8 numbers. dashes allowed
 
 Permissions enable a user to conduct CRUD operations in the system. All permissions affect a resource which is a plain language name. These are enforced at the application level. All permission dictionaries should be maintained in the application code.
 
+**Table name: Permissions**
+
 Required fields
 ``
 userId - the user record - Indexed
@@ -60,8 +64,24 @@ resource - enum[User|Donation|] - a human readable service or action identifier.
 governmentId - the government id - if set, applies to all campaigns under the government
 campaignId - the campaign id - if set, applies to only the campaign
 ``
-
 ## Campaign
+
+Campaigns are entities that will receive donation match funds. They submit donations and expenditures, and receive a matching donation. Campaigns are for ONE candidate running for office. A user can administer multiple campaigns.
+
+Required Fields
+```
+Name - Campaign name
+UserContactID - The user id who is the main treasury contact
+```
+
+Not Required Fields
+```
+FirstName - varchar(255) The first name of the person running for office
+LastName - varchar(255) The last name of the person running for office
+Office - varChar(255) The name of the office the individual is running for
+ElectionCycleId - the id of the election cycle
+```
+
 ## Election Cycle
 ## Donor
 ## Donation
