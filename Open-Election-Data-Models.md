@@ -9,7 +9,6 @@ createdAt - datetime stamp in UTC for record created
 updatedAt - datetime stamp in UTC for last update. - Indexed
 ```
 
-
 ## Government
 Governments are entities that match donations, administer donation programs and possibly run elections. All records are located against the government entity 
 
@@ -50,15 +49,28 @@ postcalCode - varchar(255) - the postal code - 5 to 8 numbers. dashes allowed
 ```
 
 ## Permissions
+
+Permissions enable a user to conduct CRUD operations in the system. All permissions affect a resource which is a plain language name. These are enforced at the application level. All permission dictionaries should be maintained in the application code.
+
 Required fields
 ``
 userId - the user record - Indexed
-permissionLevel - enum[admin|write|read]
-resource - enum[User|Donation|] - a human readable resource identifier. Can correspond to the table name, a service, capability, etc
+permissionLevel - enum[create|update|read|delete]
+resource - enum[User|Donation|] - a human readable service or action identifier. Can correspond to the table name, a service, capability, etc. The dictionary is kept in the application.
 governmentId - the government id - if set, applies to all campaigns under the government
 campaignId - the campaign id - if set, applies to only the campaign
 ``
+
 ## Settings
+Settings are undefined, added as needed, to customize the application and code for the government entity. Settings might include things like logos, colors, customized text, etc.
+
+Required Fields
+```
+governmentId - record linkage to the government
+key - varchar(255) - the setting key
+value - blob - the binary or text blob. Can be json, binary (image), text, etc.
+```
+
 ## Documents
 ## Campaign
 ## Election Cycle
