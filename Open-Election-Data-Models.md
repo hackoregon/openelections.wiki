@@ -61,6 +61,14 @@ governmentId - the government id - if set, applies to all campaigns under the go
 campaignId - the campaign id - if set, applies to only the campaign
 ``
 
+## Campaign
+## Election Cycle
+## Donor
+## Donation
+## Expenditure Report
+## Expenditure
+## Donor Match Rule
+## Resident Record
 ## Settings
 Settings are undefined, added as needed, to customize the application and code for the government entity. Settings might include things like logos, colors, customized text, etc.
 
@@ -70,15 +78,4 @@ governmentId - record linkage to the government
 key - varchar(255) - the setting key
 value - blob - the binary or text blob. Can be json, binary (image), text, etc.
 ```
-
 ## Documents
-## Campaign
-## Election Cycle
-## Donor
-## Donation
-## Expenditure Report
-## Expenditure
-## Donor Match Rule
-
-## Resident Record
-## 
