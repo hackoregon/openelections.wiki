@@ -94,7 +94,6 @@ Required Fields
 governmentId*
 name - varchar(255) - human readable and displayable name for the election cycle - i.e. Nov 12 2020.
 status - enum[open|closed] - status for the campaign cycle. maybe contain more statuses
-
 ```
 
 ## Donor
