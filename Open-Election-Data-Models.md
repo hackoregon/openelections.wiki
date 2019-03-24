@@ -2,9 +2,11 @@
 
 Required fields are the minimum number of fields required to **create the record** in the database. The application may require additional fields.
 
+Fields denoted with an asterisk * are indexed.
+
 required fields:
 ```
-id* - UID - secure unique identifier - created in postgres. Do not use integer types. - Indexed
+id* - UID - secure unique identifier - created in postgres. Do not use integer types.
 createdAt - datetime stamp in UTC for record created
 updatedAt - datetime stamp in UTC for last update. - Indexed
 ```
@@ -16,7 +18,7 @@ Governments are entities that match donations, administer donation programs and 
 
 Required fields:
 ```
-slug - varchar(24) - unique indexed - the subdomain and humanreadable name 
+slug* - varchar(24) - unique indexed - the subdomain and humanreadable name 
 for the government (i.e. portland, seattle). must be alphanumeric. 
 will be used for folders & naming items in the system
 ```
@@ -34,7 +36,7 @@ Users have access to the system, are linked to permissions and can add/edit/read
 
 Required Fields:
 ```
-email - varchar(255) - required - the email of the user -  Indexed
+email* - varchar(255) - required - the email of the user
 salt - varchar(255) - required - the application generated salt for the password
 passwordHash - varchar(255) - required - the salted md5 hash of the password (salt + password)
 ```
@@ -59,11 +61,11 @@ Permissions enable a user to conduct CRUD operations in the system. All permissi
 
 Required fields
 ``
-userId - the user record - Indexed
+userId* - the user record - Indexed
 permissionLevel - enum[create|update|read|delete]
-resource - enum[User|Donation|] - a human readable service or action identifier. Can correspond to the table name, a service, capability, etc. The dictionary is kept in the application.
-governmentId - the government id - if set, applies to all campaigns under the government
-campaignId - the campaign id - if set, applies to only the campaign
+resource* - enum[User|Donation|] - a human readable service or action identifier. Can correspond to the table name, a service, capability, etc. The dictionary is kept in the application.
+governmentId* - the government id - if set, applies to all campaigns under the government
+campaignId* - the campaign id - if set, applies to only the campaign
 ``
 ## Campaign
 
@@ -88,7 +90,7 @@ An election cycle organizes campaigns, donations, expenditures into cyclical gro
 
 Required Fields
 ```
-governmentId
+governmentId*
 name - varchar(255) - human readable and displayable name for the election cycle - i.e. Nov 12 2020.
 status - enum[open|closed] - status for the campaign cycle. maybe contain more statuses
 
