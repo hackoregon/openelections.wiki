@@ -16,8 +16,9 @@ Governments are entities that match donations, administer donation programs and 
 
 Required fields:
 ```
-slug - varchar(24) - the subdomain and huma-nreadable name for the government (i.e. portland, seattle).  - Indexed
-must be alphanumeric. will be used for folders & naming items in the system
+slug - varchar(24) - unique indexed - the subdomain and humanreadable name 
+for the government (i.e. portland, seattle). must be alphanumeric. 
+will be used for folders & naming items in the system
 ```
 Not Required
 ```
