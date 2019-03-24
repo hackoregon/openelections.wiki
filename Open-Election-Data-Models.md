@@ -66,7 +66,7 @@ campaignId - the campaign id - if set, applies to only the campaign
 ``
 ## Campaign
 
-Campaigns are entities that will receive donation match funds. They submit donations and expenditures, and receive a matching donation. Campaigns are for ONE candidate running for office. A user can administer multiple campaigns.
+Campaigns are entities that will receive donation match funds. They submit donations and expenditures, and receive a matching donation. Campaigns are for ONE candidate running for office. A user can be connected to multiple campaigns.
 
 Required Fields
 ```
@@ -83,12 +83,38 @@ ElectionCycleId - the id of the election cycle
 ```
 
 ## Election Cycle
+An election cycle organizes campaigns, donations, expenditures into cyclical groups for easy reporting and visualizations.
+
+Required Fields
+```
+governmentId
+name - varchar(255) - human readable and displayable name for the election cycle - i.e. Nov 12 2020.
+status - enum[open|closed] - status for the campaign cycle. maybe contain more statuses
+
+```
+
 ## Donor
+Campaigns enter donor information. This in a unique record for each donation and will most likely be duplicated information (i.e. name, phone, email, etc).
+
 ## Donation
-## Expenditure Report
-## Expenditure
-## Donor Match Rule
+Campaigns enter donation information from a donor. Each donation is a unique record. Donations cannot be grouped.
+
+## Donation Match
+Each donation can be matched.
+
 ## Resident Record
+A master table of residents from approved data sources. Resident records may be duplicated across data sources, (i.e. the same resident has an entry from two different data sources). A resident record may not be duplicated in a dataset.
+
+## ResidentDonorMatch
+A resident and a donor can be matched. This table records a history of matches (1 max per data source/resident)
+
+## Donor Match Rule
+
+## Expenditure
+Campaigns enter expenditures. This is a unique record for each expenditure.
+
+## Expenditure Match Rule
+
 ## Settings
 Settings are undefined, added as needed, to customize the application and code for the government entity. Settings might include things like logos, colors, customized text, etc.
 
