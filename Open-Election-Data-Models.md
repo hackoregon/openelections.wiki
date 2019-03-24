@@ -1,11 +1,14 @@
 ## All tables
 
+Required fields are the minimum number of fields required to create the record in the database.
+
 required fields:
-id* - *UID - secure unique identifier - created in postgres. Do not use integer types. - Indexed
+```
+id* - UID - secure unique identifier - created in postgres. Do not use integer types. - Indexed
 createdAt - datetime stamp in UTC for record created
 updatedAt - datetime stamp in UTC for last update. - Indexed
+```
 
-Required fields are the minimum number of fields required to create the record in the database.
 
 ## Government
 Governments are entities that match donations, administer donation programs and possibly run elections. All records are located against the government entity 
@@ -14,8 +17,7 @@ Governments are entities that match donations, administer donation programs and 
 
 Required fields:
 ```
-id*
-slug - varchar(24) - the subdomain and huma-nreadable name for the government (i.e. portland, seattle). 
+slug - varchar(24) - the subdomain and huma-nreadable name for the government (i.e. portland, seattle).  - Indexed
 must be alphanumeric. will be used for folders & naming items in the system
 ```
 Not Required
@@ -30,7 +32,7 @@ Users have access to the system, are linked to permissions and can add/edit/read
 
 Required Fields:
 ```
-email - varchar(255) - required - the email of the user
+email - varchar(255) - required - the email of the user -  Indexed
 salt - varchar(255) - required - the application generated salt for the password
 passwordHash - varchar(255) - required - the salted md5 hash of the password (salt + password)
 ```
@@ -50,13 +52,12 @@ postcalCode - varchar(255) - the postal code - 5 to 8 numbers. dashes allowed
 ## Permissions
 Required fields
 ``
-userId - the user record
+userId - the user record - Indexed
 permissionLevel - enum[admin|write|read]
 resource - enum[User|Donation|] - a human readable resource identifier. Can correspond to the table name, a service, capability, etc
 governmentId - the government id - if set, applies to all campaigns under the government
 campaignId - the campaign id - if set, applies to only the campaign
 ``
-
 ## Settings
 ## Documents
 ## Campaign
