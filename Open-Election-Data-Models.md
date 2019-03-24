@@ -9,6 +9,7 @@ required fields:
 id* - UID - secure unique identifier - created in postgres. Do not use integer types.
 createdAt - datetime stamp in UTC for record created
 updatedAt - datetime stamp in UTC for last update. - Indexed
+deletedAt - datetime stamp in UTC for deletion
 ```
 
 ## Government
