@@ -10,7 +10,7 @@ updatedAt - datetime stamp in UTC for last update. - Indexed
 ```
 
 ## Government
-Governments are entities that match donations, administer donation programs and possibly run elections. \
+Governments are entities that match donations, administer donation programs and possibly run elections.
 
 **Table Name: Governments**
 
