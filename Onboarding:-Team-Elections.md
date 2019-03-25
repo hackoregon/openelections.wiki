@@ -1,4 +1,4 @@
-** ## Onboarding:**
+## Onboarding:
 
 Joining Slack:
 
