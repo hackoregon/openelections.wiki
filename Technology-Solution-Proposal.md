@@ -17,7 +17,7 @@ Outline
 
 The Open Elections project resources are located in their own separate virtual private cloud to isolate the instances.
 
-AWS VPC - vpc-09a5f8fdbddbc9a89
+The VPC is tagged openelections.
 
 ## DNS Solution
 CSF will buy a short domain name, and then forward the name to a subdomain on the civicsoftwarefoundation.org. 
