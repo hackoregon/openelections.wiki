@@ -56,15 +56,14 @@ postcalCode - varchar(255) - the postal code - 5 to 8 numbers. dashes allowed
 
 ## Permissions
 
-Permissions enable a user to conduct CRUD operations in the system. All permissions affect a resource which is a plain language name. These are enforced at the application level. All permission dictionaries should be maintained in the application code.
+Permissions connects a user to a campaign and/or governnent.
 
 **Table name: Permissions**
 
 Required fields
 ```
 userId* - the user record - Indexed
-permissionLevel - enum[create|update|read|delete]
-resource* - enum[User|Donation|] - a human readable service or action identifier. Can correspond to the table name, a service, capability, etc. The dictionary is kept in the application.
+role - enum[superAdmin|campaignAdmin|campaignStaff]
 governmentId* - the government id - if set, applies to all campaigns under the government
 campaignId* - the campaign id - if set, applies to only the campaign
 ```
@@ -75,7 +74,6 @@ Campaigns are entities that will receive donation match funds. They submit donat
 Required Fields
 ```
 Name - Campaign name
-UserContactID - The user id who is the main treasury contact
 ```
 
 Not Required Fields
@@ -84,6 +82,7 @@ FirstName - varchar(255) The first name of the person running for office
 LastName - varchar(255) The last name of the person running for office
 Office - varChar(255) The name of the office the individual is running for
 ElectionCycleId - the id of the election cycle
+UserContactID - The user id who is the main treasury contact
 ```
 
 ## Election Cycle
