@@ -22,10 +22,11 @@ Required fields:
 slug* - varchar(24) - unique indexed - the subdomain and humanreadable name 
 for the government (i.e. portland, seattle). must be alphanumeric. 
 will be used for folders & naming items in the system
+name - varchar(255) - the display name of the government program
 ```
 Not Required
 ```
-name - varchar(255) - the display name of the government program
+
 website - varchar(255) - the government's main website for the matching program
 domain - varchar(255) - the fully qualified domain name for the program (https://www.portlandopenelections.org)
 
