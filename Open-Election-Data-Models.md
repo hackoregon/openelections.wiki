@@ -86,6 +86,8 @@ ElectionCycleId - the id of the election cycle
 UserContactID - The user id who is the main treasury contact
 ```
 
+
+
 ## Election Cycle
 An election cycle organizes campaigns, donations, expenditures into cyclical groups for easy reporting and visualizations.
 
@@ -128,3 +130,24 @@ key - varchar(255) - the setting key
 value - blob - the binary or text blob. Can be json, binary (image), text, etc.
 ```
 ## Documents
+
+## Activity Record
+
+We need an auditable activity log of all actions taken in the system.
+
+** Table Name: activities ***
+
+Required fields
+```
+id - uniq/indexed
+userId* - the user id who performed or target of the activity
+governmentId* - the government id
+activityType* - an enum of activity types
+activityRecordId* - an id of the record affected
+notes* - Plain language description of what occured
+```
+
+Not Required fields
+```
+campaignId - the campaign id
+```
