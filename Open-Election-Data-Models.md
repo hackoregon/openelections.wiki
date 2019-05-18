@@ -141,7 +141,6 @@ Required fields
 ```
 id - uniq/indexed
 userId* - the user id who performed or target of the activity
-governmentId* - the government id
 activityType* - an enum of activity types
 activityRecordId* - an id of the record affected
 notes* - Plain language description of what occured
@@ -150,4 +149,5 @@ notes* - Plain language description of what occured
 Not Required fields
 ```
 campaignId - the campaign id
+governmentId - the government id
 ```
