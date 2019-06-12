@@ -142,3 +142,32 @@ Not Required fields
 campaignId - the campaign id
 governmentId - the government id
 ```
+
+## Expenditures
+Expenditures are line item expenses submitted by campaigns.
+
+Required
+```
+date - UTC integer
+type - ENUM Expenditure, Other, Other Disbursement
+subtype - Expenditure - ENUM Accounts Payable, Cash Expenditure, Personal Expenditure for Reimbursement. Other - Accounts Payable Rescinded, Cash Balance Adjustment. Other Disbursement -Miscellaneous Other Disbursement, Return or Refund of Contribution.
+payeeType - Individual, Business Entity, Candidate’s Immediate Family, Labor Organization, Political Committee, Political Party Committee, Unregistered Committee, Other
+payeeName - string
+address - string
+city - string
+state - string
+zip - string
+amount - decimal
+paymentMethod - Check, Credit Card, Debit Card, Electronic Check, Electronic Funds Transfer
+description - string
+campaignId 
+governmentId
+expenditureStatus: Archived, Draft, Submitted, Out of Compliance, In Compliance
+```
+
+Not required
+```
+
+checkNumber - string
+notes - string
+```
