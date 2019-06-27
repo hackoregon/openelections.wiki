@@ -4,7 +4,14 @@ Our project uses [Git Flow](https://jeffkreeftmeijer.com/git-flow/). We use a de
 
 ### Settings
 
-First, setup GitFlow on your machine. [Installation Guide](https://github.com/nvie/gitflow/wiki/Installation) Second, clone the repo locally. Finally, update your .git/config settings for the project by opening the file openelections/.git/config, and replace with the following:
+First, setup GitFlow on your machine. [Installation Guide](https://github.com/nvie/gitflow/wiki/Installation)
+
+Second, clone the repo locally and checkout origin/master branch locally:
+
+`git checkout --track origin/master`
+
+
+Finally, update your .git/config settings for the project by opening the file openelections/.git/config, and replace with the following:
 
 ```
 [core]
