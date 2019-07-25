@@ -37,7 +37,7 @@ Finally, update your .git/config settings for the project by opening the file op
 
 ### Development Flow
 
-To get started, hop onto our Projects board and identify a story. Next, create a feature branch off of develop and push to GitHub:
+To get started, hop onto our Projects board and identify a story and assign yourself. Next, create a feature branch off of develop and push to GitHub:
 
 ```
 git checkout develop
