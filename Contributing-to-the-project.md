@@ -24,7 +24,7 @@ Then, update your .git/config settings for the project by opening the file opene
 
 Finally, checkout origin/develop branch locally:
 
-`git checkout --track origin/develop`
+`git checkout --track origin/master`
 
 ### Development Flow
 
