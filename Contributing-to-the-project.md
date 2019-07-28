@@ -8,19 +8,9 @@ First, setup GitFlow on your machine. [Installation Guide](https://github.com/nv
 
 Second, clone the repo locally.
 
-Then, update your .git/config settings for the project by opening the file openelections/.git/config, and replace with the following:
+Then, update your .git/config settings for the project by opening the file openelections/.git/config, and add the following to the end:
 
 ```
-[core]
-	repositoryformatversion = 0
-	filemode = true
-	bare = false
-	logallrefupdates = true
-	ignorecase = true
-	precomposeunicode = true
-[remote "origin"]
-	url = git@github.com:hackoregon/openelections.git
-	fetch = +refs/heads/*:refs/remotes/origin/*
 [gitflow "branch"]
 	master = master
 	develop = develop
