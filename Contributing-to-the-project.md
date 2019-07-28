@@ -8,9 +8,30 @@ First, setup GitFlow on your machine. [Installation Guide](https://github.com/nv
 
 Second, clone the repo locally.
 
-Then, update your .git/config settings for the project by opening the file openelections/.git/config, and add the following to the end:
+Then, checkout origin/develop branch locally:
+
+`git checkout --track origin/master`
+ 
+Finally, update your .git/config settings for the project by opening the file openelections/.git/config, and replace the file with following:
+
 
 ```
+[core]
+	repositoryformatversion = 0
+	filemode = true
+	bare = false
+	logallrefupdates = true
+	ignorecase = true
+	precomposeunicode = true
+[remote "origin"]
+	url = git@github.com:hackoregon/openelections.git
+	fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "develop"]
+	remote = origin
+	merge = refs/heads/develop
+[branch "master"]
+	remote = origin
+	merge = refs/heads/master
 [gitflow "branch"]
 	master = master
 	develop = develop
@@ -20,11 +41,8 @@ Then, update your .git/config settings for the project by opening the file opene
 	hotfix = hotfix/
 	support = support/
 	versiontag =
+
 ```
-
-Finally, checkout origin/develop branch locally:
-
-`git checkout --track origin/master`
 
 ### Development Flow
 
@@ -40,6 +58,4 @@ git commit --allow-empty -m "Starting feature work on GH-26"
 Now, open a pull request and label with WIP: Your Feature Name GH-26. This will let everyone know you are ready to start working on the issue and tag the issue with you PR. Write your code, commit small stuff often and rebase off develop often.
 
 When the PR is ready, remove WIP from the title, and we'll get it reviewed and merged in.
-
-
 
