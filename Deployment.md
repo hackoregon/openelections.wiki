@@ -1,5 +1,5 @@
 # Process for deploying new version of Open Elections to Staging
-1. Merge changes to master
+1. Merge changes to develop
 2. Changes will be automatically deployed to staging
 
 # Process for deploying new version of Open Elections from Staging to Production
